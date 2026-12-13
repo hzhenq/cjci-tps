@@ -1,0 +1,42 @@
+{
+  "title": "cjci-tps v1.0.0: LD-aware cell-type-resolved joint causal inference and target prioritization scoring",
+  "description": "Installable Python package (cjci-tps v1.0.0), unit tests, real-LD 1000 Genomes EUR SNP-level simulation and stress-test benchmarks, coloc.susie multi-signal verification scripts, runtime scaling benchmarks, and publication figure reproduction scripts for cell-type-resolved Joint Causal Inference (cJCI) and Target Prioritization Scoring (TPS) in glioma.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "He, Zhenqiang",
+      "affiliation": "Department of Neurosurgery/Neuro-oncology, State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou 510060, P. R. China"
+    },
+    {
+      "name": "Zhang, Jie",
+      "affiliation": "Department of Gastric Surgery, State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou 510060, P. R. China"
+    },
+    {
+      "name": "Zhou, Zhihuan",
+      "affiliation": "Department of Neurosurgery/Neuro-oncology, State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou 510060, P. R. China"
+    },
+    {
+      "name": "Mou, Yonggao",
+      "affiliation": "Department of Neurosurgery/Neuro-oncology, State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou 510060, P. R. China"
+    }
+  ],
+  "keywords": [
+    "single-cell eQTL",
+    "Mendelian randomization",
+    "Bayesian colocalization",
+    "linkage disequilibrium",
+    "hierarchical Bayesian model",
+    "target prioritization",
+    "glioma",
+    "PyMC"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hzhenq/cjci-tps",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

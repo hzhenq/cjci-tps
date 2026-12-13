@@ -1,0 +1,34 @@
+# Byte-compiled / Python packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# Generated outputs (re-creatable via reproducibility scripts)
+outputs/
+cjci_results/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+task_key,task,n_sel,n_tested,rep,wall_sec,mcmc_only_sec,self_rss_mb,child_rss_mb,peak_rss_mb,divergences
+LD_sufficient_stats,LD sufficient statistics (144 loci),144,10924,0,0.02,,313.0,0.0,313.0,0
+LD_sufficient_stats,LD sufficient statistics (144 loci),144,10924,1,0.02,,313.7,0.0,313.7,0
+LD_sufficient_stats,LD sufficient statistics (144 loci),144,10924,2,0.02,,310.7,0.0,310.7,0
+INTACT_EM,"INTACT exact EM (10,924 tests)",144,10924,0,0.001,,312.0,0.0,312.0,0
+INTACT_EM,"INTACT exact EM (10,924 tests)",144,10924,1,0.001,,312.7,0.0,312.7,0
+INTACT_EM,"INTACT exact EM (10,924 tests)",144,10924,2,0.001,,310.6,0.0,310.6,0
+cJCI_Conservative,"cJCI Conservative (4x2,000 NUTS)",144,10924,0,8.963,,559.9,,559.9,0
+cJCI_Conservative,"cJCI Conservative (4x2,000 NUTS)",144,10924,1,8.698,,568.5,,568.5,0
+cJCI_Conservative,"cJCI Conservative (4x2,000 NUTS)",144,10924,2,8.846,,563.4,,563.4,0
+cJCI_Extended,"cJCI Extended 61-pt + LKJ (4x2,000 NUTS)",144,10924,0,103.948,,618.5,,618.5,0
+cJCI_Extended,"cJCI Extended 61-pt + LKJ (4x2,000 NUTS)",144,10924,1,149.946,,624.1,,624.1,0
+cJCI_Extended,"cJCI Extended 61-pt + LKJ (4x2,000 NUTS)",144,10924,2,98.553,,620.2,,620.2,0
+TPS_Dirichlet_MC,"TPS + 1,000 Dirichlet MC (71 genes)",71,10924,0,0.0057,,312.31,17.23,312.31,0
+TPS_Dirichlet_MC,"TPS + 1,000 Dirichlet MC (71 genes)",71,10924,1,0.0008,,310.0,17.23,310.0,0
+TPS_Dirichlet_MC,"TPS + 1,000 Dirichlet MC (71 genes)",71,10924,2,0.0008,,312.55,17.25,312.55,0

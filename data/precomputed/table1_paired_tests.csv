@@ -1,0 +1,12 @@
+method_a,method_b,metric,mean_a,mean_b,mean_diff,t_stat,p_two_sided
+cJCI_Conservative,INTACT,AUROC,0.924254,0.879185,0.045070,7.9765,2.266161e-05
+cJCI_Conservative,INTACT,AUPRC,0.942043,0.896934,0.045109,5.4676,3.964729e-04
+cJCI_Conservative,INTACT,Overall_FPR,0.067281,0.151313,-0.084032,-7.1100,5.605651e-05
+cJCI_Conservative,INTACT,rate_H3_confounded,0.223333,0.372361,-0.149028,-3.3070,9.127288e-03
+cJCI_Conservative,Naive_Indep_cJCI,rate_null_shared_snp,0.013043,0.882262,-0.869219,-23.9224,1.861634e-09
+cJCI_Conservative,Naive_Indep_cJCI,Overall_FPR,0.067281,0.357552,-0.290271,-11.2736,1.308209e-06
+cJCI_Conservative,Sequential_MR_coloc,AUROC,0.924254,0.833613,0.090641,10.7628,1.934416e-06
+cJCI_Conservative,Sequential_MR_coloc,rate_causal_indep_weak,0.677782,0.490983,0.186799,5.1623,5.932913e-04
+cJCI_Extended,Sequential_MR_coloc,rate_causal_indep_weak,0.711871,0.490983,0.220888,6.3523,1.325159e-04
+cJCI_Extended,INTACT,Brier,0.103438,0.130726,-0.027289,-4.0089,3.069005e-03
+cJCI_Extended,coloc_PPH4_075,Brier,0.103438,0.157028,-0.053590,-5.8040,2.581708e-04

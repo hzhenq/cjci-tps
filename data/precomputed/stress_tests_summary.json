@@ -1,0 +1,51 @@
+{
+  "elapsed_sec": 628.4,
+  "stress_A_mean_fp_per_genome": {
+    "INTACT": 2.2,
+    "Naive_Indep_cJCI": 13.8,
+    "Sequential_MR_coloc": 1.2,
+    "cJCI_Conservative": 1.2,
+    "cJCI_Extended": 1.2,
+    "coloc_PPH4_075": 5.8
+  },
+  "stress_A_mean_ascertained_FPR": {
+    "INTACT": 0.0636,
+    "Naive_Indep_cJCI": 0.3263,
+    "Sequential_MR_coloc": 0.0323,
+    "cJCI_Conservative": 0.0323,
+    "cJCI_Extended": 0.0323,
+    "coloc_PPH4_075": 0.1492
+  },
+  "stress_B_partial_recall": {
+    "INTACT": 0.951,
+    "Naive_Indep_cJCI": 0.9099,
+    "Sequential_MR_coloc": 0.9176,
+    "cJCI_Conservative": 0.9099,
+    "cJCI_Extended": 0.9346,
+    "coloc_PPH4_075": 0.9423
+  },
+  "stress_B_bystander_FPR": {
+    "INTACT": 0.0,
+    "Naive_Indep_cJCI": 0.0,
+    "Sequential_MR_coloc": 0.0,
+    "cJCI_Conservative": 0.0,
+    "cJCI_Extended": 0.0,
+    "coloc_PPH4_075": 0.0
+  },
+  "stress_C_antagonistic_power": {
+    "INTACT": 0.7063,
+    "Naive_Indep_cJCI": 0.0184,
+    "Sequential_MR_coloc": 0.3722,
+    "cJCI_Conservative": 0.0153,
+    "cJCI_Extended": 0.0153,
+    "coloc_PPH4_075": 0.3752
+  },
+  "stress_C_concordant_power": {
+    "INTACT": 0.6649,
+    "Naive_Indep_cJCI": 0.4234,
+    "Sequential_MR_coloc": 0.3538,
+    "cJCI_Conservative": 0.4237,
+    "cJCI_Extended": 0.4267,
+    "coloc_PPH4_075": 0.3606
+  }
+}

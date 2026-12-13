@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+title: "cjci-tps: LD-aware cell-type-resolved joint causal inference and target prioritization scoring"
+message: "If you use cjci-tps in your research, please cite this software and the accompanying manuscript."
+type: software
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/hzhenq/cjci-tps"
+url: "https://github.com/hzhenq/cjci-tps"
+abstract: >-
+  LD-aware hierarchical Bayesian framework for cell-type-resolved Joint Causal
+  Inference (cJCI) and causally gated four-dimensional Target Prioritization
+  Scoring (TPS) from single-cell cis-eQTL and GWAS summary statistics.
+keywords:
+  - single-cell eQTL
+  - Mendelian randomization
+  - Bayesian colocalization
+  - linkage disequilibrium
+  - hierarchical Bayesian model
+  - target prioritization
+  - glioma
+authors:
+  - family-names: "He"
+    given-names: "Zhenqiang"
+    alias: "hzhenq"
+    affiliation: "Department of Neurosurgery/Neuro-oncology, State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou 510060, P. R. China"
+  - family-names: "Zhang"
+    given-names: "Jie"
+    affiliation: "Department of Gastric Surgery, State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou 510060, P. R. China"
+  - family-names: "Zhou"
+    given-names: "Zhihuan"
+    affiliation: "Department of Neurosurgery/Neuro-oncology, State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou 510060, P. R. China"
+  - family-names: "Mou"
+    given-names: "Yonggao"
+    affiliation: "Department of Neurosurgery/Neuro-oncology, State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou 510060, P. R. China"
+preferred-citation:
+  type: article
+  title: >-
+    Cell-type-resolved joint causal inference (cJCI) with target prioritization
+    scoring (TPS): an LD-aware hierarchical Bayesian framework for discovering
+    therapeutically targetable glioma genes from single-cell eQTL
+  journal: "Briefings in Bioinformatics"
+  year: 2026
+  authors:
+    - family-names: "He"
+      given-names: "Zhenqiang"
+    - family-names: "Zhang"
+      given-names: "Jie"
+    - family-names: "Zhou"
+      given-names: "Zhihuan"
+    - family-names: "Mou"
+      given-names: "Yonggao"

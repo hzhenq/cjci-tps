@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cjci-tps"
+version = "1.0.0"
+description = "Cell-type-resolved Joint Causal Inference (cJCI) and Target Prioritization Score (TPS) with LD-aware shared-GWAS covariance and full-genome ascertainment calibration."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Zhenqiang He"},
+    {name = "Jie Zhang"},
+    {name = "Zhihuan Zhou"},
+    {name = "Yonggao Mou"},
+]
+keywords = [
+    "single-cell eQTL",
+    "Mendelian randomization",
+    "colocalization",
+    "Bayesian hierarchical model",
+    "linkage disequilibrium",
+    "target prioritization",
+    "glioma",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "pymc>=5.10",
+    "pytensor>=2.18",
+    "arviz>=0.17",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+figures = ["matplotlib>=3.8", "pillow>=10.0"]
+
+[project.urls]
+Homepage = "https://github.com/hzhenq/cjci-tps"
+Repository = "https://github.com/hzhenq/cjci-tps"
+Issues = "https://github.com/hzhenq/cjci-tps/issues"
+
+[project.scripts]
+cjci-run = "cjci.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

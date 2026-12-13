@@ -1,0 +1,21 @@
+{
+  "os": "macOS-26.5.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu_brand": "Apple M5 Pro",
+  "cpu_logical_cores": 18,
+  "total_ram_gb": 64.0,
+  "python": "3.11.15",
+  "pymc": "5.28.5",
+  "pytensor": "2.38.3",
+  "arviz": "0.23.4",
+  "numpy": "2.4.6",
+  "pandas": "3.0.5",
+  "scipy": "1.17.1",
+  "r": "4.5.3 (2026-03-11)",
+  "coloc": "5.2.3",
+  "susieR": "0.14.2",
+  "ggplot2": "4.0.3",
+  "data.table": "1.18.4",
+  "plink": "1.9",
+  "cjci_tps_release": "1.0.0"
+}
