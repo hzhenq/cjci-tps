@@ -3,6 +3,7 @@ title: "cjci-tps: LD-aware cell-type-resolved joint causal inference and target 
 message: "If you use cjci-tps in your research, please cite this software and the accompanying manuscript."
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25156243"
 date-released: "2026-12-13"
 license: MIT
 repository-code: "https://github.com/hzhenq/cjci-tps"

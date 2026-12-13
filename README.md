@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
 [![Release](https://img.shields.io/badge/Release-v1.0.0-0F766E.svg)](https://github.com/hzhenq/cjci-tps/releases/tag/v1.0.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25156243.svg)](https://doi.org/10.5281/zenodo.25156243)
 
 **Cell-type-resolved Joint Causal Inference (`cJCI`) and Four-Dimensional Target Prioritization Scoring (`TPS`)**
 
@@ -139,7 +140,7 @@ All analyses rely exclusively on publicly available summary statistics and refer
 
 If you use `cjci-tps` in your work, please cite this software (see [CITATION.cff](CITATION.cff)) and the accompanying manuscript:
 
-> He Z, Zhang J, Zhou Z, Mou Y. *Cell-type-resolved joint causal inference (cJCI) with target prioritization scoring (TPS): an LD-aware hierarchical Bayesian framework for discovering therapeutically targetable glioma genes from single-cell eQTL*. *Briefings in Bioinformatics* (submitted, 2026). Software repository: https://github.com/hzhenq/cjci-tps
+> He Z, Zhang J, Zhou Z, Mou Y. *Cell-type-resolved joint causal inference (cJCI) with target prioritization scoring (TPS): an LD-aware hierarchical Bayesian framework for discovering therapeutically targetable glioma genes from single-cell eQTL*. *Briefings in Bioinformatics* (submitted, 2026). Software archive: https://doi.org/10.5281/zenodo.25156243 (GitHub: https://github.com/hzhenq/cjci-tps)
 
 ## Authors
 
